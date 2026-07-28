@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Auto Backup content (Android 11 and below). The Keystore-bound recovery
+    snapshot is implicitly excluded (only datastore/ and images/ are included): its key cannot survive a reinstall, so backing it up
+    would only restore an undecryptable file.
+-->
+<full-backup-content>
+    <include domain="database" path="." />
+    <include domain="file" path="datastore" />
+    <include domain="file" path="images" />
+</full-backup-content>

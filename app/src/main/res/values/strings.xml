@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChillMate</string>
+    <string name="shortcut_log">Log night</string>
+    <string name="shortcut_timers">Timers</string>
+    <string name="shortcut_panic">Panic</string>
+    <string name="shortcut_route">Route home</string>
+    <string name="shortcut_risk">Risk checker</string>
+    <string name="widget_description">Your daily score — nothing sensitive, updates when you open the app</string>
+</resources>

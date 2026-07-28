@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ system splash: brand glyph on the chill dark background. -->
+    <style name="Theme.ChillMate" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/chill_dark_background</item>
+        <item name="android:statusBarColor">@color/chill_dark_background</item>
+        <item name="android:navigationBarColor">@color/chill_dark_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowSplashScreenBackground">@color/chill_dark_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/chillmate_glyph</item>
+    </style>
+</resources>

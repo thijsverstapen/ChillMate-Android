@@ -1,0 +1,40 @@
+# --- Secrets: NEVER commit these ---
+# The old ChillMate-Android repo leaked its upload keystore and Play API key by
+# committing exactly these. Keep them out of version control, always.
+keystore.properties
+*.jks
+*.keystore
+play-store-credentials.json
+**/play-store-credentials.json
+*.p12
+*.pepk
+fastlane/*.json
+
+# --- Android / Gradle build output ---
+.gradle/
+build/
+app/build/
+wear/build/
+# AGP also drops bundle/apk output straight into <module>/release/
+release/
+app/release/
+wear/release/
+*.aab
+*.apk
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# --- Local-only notes ---
+# Contains a keystore fingerprint, a service-account address and an old
+# plaintext password — must never be published to a public repo.
+SECURITY_INCIDENT.md
+
+# --- IDE ---
+.idea/
+*.iml
+.kotlin/
+
+# --- OS ---
+.DS_Store

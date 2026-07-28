@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 12+ backup rules. Cloud backup requires end-to-end encryption
+    capability (device lock-screen secret) — without it, nothing is uploaded.
+    Device-to-device transfer uses the same content.
+-->
+<data-extraction-rules>
+    <cloud-backup disableIfNoEncryptionCapabilities="true">
+        <include domain="database" path="." />
+        <include domain="file" path="datastore" />
+        <include domain="file" path="images" />
+        </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="." />
+        <include domain="file" path="datastore" />
+        <include domain="file" path="images" />
+        </device-transfer>
+</data-extraction-rules>

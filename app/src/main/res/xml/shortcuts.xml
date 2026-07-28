@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Long-press launcher shortcuts (port of the iOS quick actions), each bound to
+    the OPEN_APP_FEATURE built-in intent so Google Assistant can open them by
+    voice — the Android counterpart of Siri / App Intents
+    ("Hey Google, open panic in ChillMate").
+-->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="log"
+        android:enabled="true"
+        android:icon="@drawable/ic_notification"
+        android:shortcutShortLabel="@string/shortcut_log">
+        <intent
+            android:action="com.bijthijs.chillmate.OPEN_LOG"
+            android:targetPackage="com.bijthijs.chillmate"
+            android:targetClass="com.bijthijs.chillmate.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@string/shortcut_log" />
+        </capability-binding>
+    </shortcut>
+    <shortcut
+        android:shortcutId="timers"
+        android:enabled="true"
+        android:icon="@drawable/ic_notification"
+        android:shortcutShortLabel="@string/shortcut_timers">
+        <intent
+            android:action="com.bijthijs.chillmate.OPEN_TIMERS"
+            android:targetPackage="com.bijthijs.chillmate"
+            android:targetClass="com.bijthijs.chillmate.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@string/shortcut_timers" />
+        </capability-binding>
+    </shortcut>
+    <shortcut
+        android:shortcutId="panic"
+        android:enabled="true"
+        android:icon="@drawable/ic_notification"
+        android:shortcutShortLabel="@string/shortcut_panic">
+        <intent
+            android:action="com.bijthijs.chillmate.OPEN_PANIC"
+            android:targetPackage="com.bijthijs.chillmate"
+            android:targetClass="com.bijthijs.chillmate.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@string/shortcut_panic" />
+        </capability-binding>
+    </shortcut>
+    <shortcut
+        android:shortcutId="risk"
+        android:enabled="true"
+        android:icon="@drawable/ic_notification"
+        android:shortcutShortLabel="@string/shortcut_risk">
+        <intent
+            android:action="com.bijthijs.chillmate.OPEN_RISK"
+            android:targetPackage="com.bijthijs.chillmate"
+            android:targetClass="com.bijthijs.chillmate.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@string/shortcut_risk" />
+        </capability-binding>
+    </shortcut>
+    <shortcut
+        android:shortcutId="route"
+        android:enabled="true"
+        android:icon="@drawable/ic_notification"
+        android:shortcutShortLabel="@string/shortcut_route">
+        <intent
+            android:action="com.bijthijs.chillmate.OPEN_ROUTE"
+            android:targetPackage="com.bijthijs.chillmate"
+            android:targetClass="com.bijthijs.chillmate.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@string/shortcut_route" />
+        </capability-binding>
+    </shortcut>
+</shortcuts>
